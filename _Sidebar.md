@@ -1,0 +1,1 @@
+[Verkefni 1](https://github.com/sveinnoli/vesm2h21/wiki/Verkefni-1)
