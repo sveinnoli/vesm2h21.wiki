@@ -11,3 +11,5 @@
 [dht 11 upplysingar](https://github.com/VESM2VT/Efni/blob/main/Skynjarar/dht11.md)
 
 [dht 11 tutorial](https://lastminuteengineers.com/dht11-module-arduino-tutorial/)
+
+[Timasetningar](https://github.com/VESM2VT/Efni/blob/main/Kennsluefni/Timasetning.md)
